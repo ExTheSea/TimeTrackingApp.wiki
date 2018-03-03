@@ -1,0 +1,1 @@
+Contains documentation for the initial planning and prototyping phase
